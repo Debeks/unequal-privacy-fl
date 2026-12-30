@@ -40,14 +40,14 @@ Run everything from the repository root.
 # Main experiment: seeds 1 to 5, worst-case ε in {1, 3, 8} plus a no-DP run
 python3 paper_experiments/real_federated_privacy.py 1 2 3 4 5
 
-# Extra privacy levels used in Fig. 3
+# Extra privacy levels used in Fig. 4
 TARGETS=0.5,2,5 SKIP_NONE=1 TAG=extra_ python3 paper_experiments/real_federated_privacy.py 1 2 3 4 5
 
 # Figures
 python3 figures/fig_arch.py      # Fig. 1, federation setup
 python3 figures/fig_eps.py       # Fig. 2, ε per institution
-python3 figures/fig_curve.py     # Fig. 3, accuracy vs. ε (reads results/)
-python3 figures/scaling.py       # Fig. 4 and the ε-ratio sensitivity values (accountant only, no training)
+python3 figures/fig_curve.py     # Fig. 4, accuracy vs. ε (reads results/)
+python3 figures/scaling.py       # Fig. 3 and the ε-ratio sensitivity values (accountant only, no training)
 ```
 
 The main experiment takes about 10 minutes per seed on a laptop CPU.
