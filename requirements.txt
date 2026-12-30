@@ -1,0 +1,8 @@
+# Tested with Python 3.10-3.11. Intel Macs: PyTorch stops at 2.2.x, so keep numpy<2 and opacus 1.5.2.
+numpy<2
+pandas
+scikit-learn
+scipy
+matplotlib
+torch
+opacus==1.5.2
